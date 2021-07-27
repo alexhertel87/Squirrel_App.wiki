@@ -1,0 +1,1 @@
+![Database Schema Diagram](https://github.com/alexhertel87/Squirrel_App/blob/73bbac05b77749405815750bc98b2b8837bea268/Wiki_Files/Squirrel.png)
