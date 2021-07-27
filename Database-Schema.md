@@ -23,13 +23,13 @@ GET `/api/user/:user_id/medications/active` Returns list of all the user's curre
 
 GET `/api/user/:user_id/medications/log` Returns the log of medications the user took on time
 
-POST `/api/user/:user_id/medications` Adds a new medication to the list of current user's current medications
+POST `/api/user/:user_id/medications/new` Adds a new medication to the list of current user's current medications
 
-POST `/api/user/:user_id/medications/log` Adds a new medication to the list of current user's current medications
+POST `/api/user/:user_id/medications/:med_id/log` Adds a medication marked as "taken" to the log of the current user's medication log
 
-PATCH `/api/user/:user_id/medications` Edits details about a user's particular medication
+PATCH `/api/user/:user_id/medications/:med_id` Edits details about a user's particular medication
 
-DELETE `/api/user/:user_id/medications` Deletes a single medication from the user's list of current/active medications
+DELETE `/api/user/:user_id/medications/:med_id/delete` Deletes a single medication from the user's list of current/active medications
 
 ***
 
