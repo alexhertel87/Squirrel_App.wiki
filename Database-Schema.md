@@ -1,4 +1,4 @@
-![Database Schema Diagram](https://github.com/alexhertel87/Squirrel_App/blob/73bbac05b77749405815750bc98b2b8837bea268/Wiki_Files/Squirrel.png)
+![Database Schema Diagram](https://github.com/alexhertel87/Squirrel_App/blob/cd743ac75bd41f277cab6cda63d4e048c084b67d/Squirrel.png)
 
 ### Users
 GET `/api/users` Returns the information for all users
