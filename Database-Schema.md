@@ -27,7 +27,7 @@ POST `/api/user/:user_id/medications/new` Adds a new medication to the list of c
 
 POST `/api/user/:user_id/medications/:med_id/log` Adds a medication marked as "taken" to the log of the current user's medication log
 
-PATCH `/api/user/:user_id/medications/:med_id` Edits details about a user's particular medication
+PATCH `/api/user/:user_id/medications/:med_id/update` Edits details about a user's particular medication
 
 DELETE `/api/user/:user_id/medications/:med_id/delete` Deletes a single medication from the user's list of current/active medications
 
